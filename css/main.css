@@ -58,3 +58,12 @@ frist
     padding: 15px;
     background-color: darkviolet;
  }
+ .search-container input{
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background-color: darkslategrey;
+    color: yellowgreen;
+ }

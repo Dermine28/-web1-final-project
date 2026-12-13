@@ -1,0 +1,19 @@
+frist
+/* reset defalut spacing*/
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+ 
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* the main header will container*/
+.site-header{
+    background-color: beige;
+    padding: 20;
+    max-width: 480px;/* so it will keep mobile view on the deskotp screens*/
+    margin: 0 auto;
+}

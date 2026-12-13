@@ -11,7 +11,7 @@ frist
 /* the main header will container*/
 .site-header{
     background-color: beige;
-    width: 290px;
+    width: 670px;
     height: 50vh;
     display: flex;
     flex-direction: column;
@@ -67,3 +67,68 @@ frist
     background-color: darkslategrey;
     color: yellowgreen;
  }
+ .search-container button{
+    background-color: darkviolet;
+    color: blanchedalmond;
+    border: 1px solid gold;
+    padding-left: none;
+    padding: 0 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+ .search-container button:hover{
+    background-color: floralwhite;
+ }
+second
+ *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+
+ .hero-banner{
+    /*this were I will place me imager*/
+    background-image: url(main-banner.jpg );
+    background-size: cover;
+    background-position: center;
+    padding: 80px 20px;
+ }
+ .hero-content{
+    min-width: 1100px;
+    margin: 0 auto;
+    /* I want you to creates a semi-transparent and also want it to be
+     dark overlay box behind the text on the background*/
+     background-color: cyan(34,34,34,0.75);
+     color: darkslategrey;
+     padding: 60px 40px;
+ }
+.hero-content h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+.hero-content p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    max-width: 850px;
+}
+.cta-button {
+    display: inline-block;
+    background-color: darkgrey;
+    color: khaki;
+    text-decoration: none;
+    font-size: 1.25rem;
+    padding: 25px 35px;
+}
+,.cta-button:hover{
+    background-color: coral;
+}
+.cta-button span{
+    margin-left: 10px;
+    font-size: 0.9rem;
+}

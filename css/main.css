@@ -1,87 +1,91 @@
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(95, 121, 160);
+    background-color: azure;
+    line-height: 1.6;
+}
 frist
 /* reset defalut spacing*/
+
 *{
     box-sizing: border-box;
-    margin: 10;
-    padding: 10;
-        font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
 }
 
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
 
 /* the main header will container*/
-.site-header{
-    background-color: beige;
-    width: 670px;
-    height: 50vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+.main-nav{
+    background-color: #222222;
+    padding: 100px;
+    margin: 0auto;
 }
-/* Top orange and yellow will be the header section*/
-.site-header{
-    background: linear-gradient(180deg,#e8f312 0%,#f1c40f 100%);
-    padding: 25px 20px;
-    position: relative;
-    min-height: 220px;
-    display:flex ;
-    flex-direction: column;
-    justify-content: flex-end;
-    align-items: center;
-}
- /* star positioning (than I will assuming an image)*/
- .stars-logo{
-    position: absolute;
-    top: 20px;
-    left: 20px;
-    color: brown;
-    font-size: 24px;
- }
 
- .active-page{
-    color: darkgrey;
-    font-size: 18px;
-    font-weight: 500;
-    text-decoration: none;
- }
- nav-links a {
-    color: darkorange;
-    text-decoration: none;
-    font-size: 18px;
-    transition: color 0.2 ease;
- }
- .nav-links a:hove {
-    color: indianred;
- }
- /*on the bottom the will be a search bar*/
- .search-container{
+/* the gold box for the logo and active home link */
+.logo-container{
+    background-color: #c78c06;
+    padding: 15px 15px 10px 15px;
     display: flex;
-    padding: 15px;
-    background-color: darkviolet;
- }
- .search-container input{
-    width: 100%;
-    padding: 10px 12px;
+    flex-direction: column;
+}
+
+.logo {
+    width: 80px;
+    align-self: flex-start;
+    margin-bottom: 10px;
+}
+
+.active-link {
+    color: #222222;
+    text-decoration: none;
+    text-align: center;
+    font-size: 1rem;
+}
+
+/* the navigation menu will be */
+.main-nav ul {
+    list-style: none;
+    text-align: center;
+}
+.main-nav li{
+    margin: 22px 0;
+}
+
+.main-nav a{
+    color: #c78c06;
+    text-decoration: none;
+    font-size: 1rem;
+}
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+/* the search bar will be*/
+.search-form{
+    display: flex;
+    width: 200%;
+    margin top:20px;
+    padding: 40px;
+}
+.search-from button{
+    flex: 2;
     border: none;
-    outline: none;
-    font-size: 16px;
-    background-color: darkslategrey;
-    color: yellowgreen;
- }
- .search-container button{
-    background-color: darkviolet;
-    color: blanchedalmond;
-    border: 1px solid gold;
-    padding-left: none;
-    padding: 0 14px;
+    font-size: 1rem;
+}
+.search-form button{
+    background-color: #222222;
+    color: #c78c06;
+    border: 1px solid #c78c06;
+    padding: 3 30px;
     cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
- }
- .search-container button:hover{
-    background-color: floralwhite;
- }
-second
+    font-size: 1.1remm;
+}
+end fo the first
+
  *{
     box-sizing: border-box;
     margin: 0;
@@ -91,7 +95,7 @@ second
 
  .hero-banner{
     /*this were I will place me imager*/
-    background-image: url(main-banner.jpg );
+    background-image: url(../image/main-banner.jpg );
     background-size: cover;
     background-position: center;
     padding: 80px 20px;
@@ -102,7 +106,7 @@ second
     /* I want you to creates a semi-transparent and also want it to be
      dark overlay box behind the text on the background*/
      background-color: cyan(34,34,34,0.75);
-     color: darkslategrey;
+     color: #ffffff;
      padding: 60px 40px;
  }
 .hero-content h1 {
@@ -119,16 +123,19 @@ second
 }
 .cta-button {
     display: inline-block;
-    background-color: darkgrey;
-    color: khaki;
+    background-color: goldenrod;
+    color: black;
     text-decoration: none;
     font-size: 1.25rem;
     padding: 25px 35px;
+    transition: background-color 0.2s ease;
 }
 ,.cta-button:hover{
-    background-color: coral;
+    background-color: #e0a00b;
 }
 .cta-button span{
     margin-left: 10px;
     font-size: 0.9rem;
 }
+the end
+
